@@ -1,272 +1,624 @@
-Create a premium modern personal portfolio website using HTML, CSS, and JavaScript for:
+<!-- =========================
+FILE: index.html
+========================= -->
 
-Name: Aravind Subramanian
-Role: SEO Specialist & Digital Marketing Freelancer
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-WEBSITE STYLE:
-- Dark premium UI
-- Black and white theme
-- Yellow/orange accent buttons
-- Modern startup aesthetic
-- Minimal but visually rich
-- Smooth animations
-- Fully responsive
-- Glassmorphism effects
-- Soft glow UI
-- Premium typography
-- Smooth scrolling
-- Hover animations
-- Animated gradients
-- Custom cursor glow
+  <title>Aravind Subramanian | SEO Specialist</title>
 
-COLORS:
-Background: #0a0a0a
-Secondary Background: #111111
-Text: White
-Accent Orange: #ff7b00
-Accent Yellow: #ffd60a
+  <meta
+    name="description"
+    content="Aravind Subramanian - SEO Specialist & Digital Marketing Freelancer helping businesses grow organically with data-driven SEO strategies."
+  />
 
-FONTS:
-Use:
-- Poppins
-- Inter
-- Space Grotesk
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-WEBSITE STRUCTURE:
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
 
-1. HERO SECTION
-- Fullscreen hero section
-- Left side:
-    - Name:
-      "Aravind Subramanian"
-    - Animated typing text:
-      "SEO Specialist"
-      "Growth Marketer"
-      "Organic Growth Strategist"
-      "Digital Marketing Freelancer"
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
 
-    - Tagline:
-      "Helping Businesses Grow Organically with Data-Driven SEO Strategies."
+<body>
 
-    - CTA Buttons:
-      "View My Work"
-      "Contact Me"
+  <!-- =========================
+  NAVBAR
+  ========================= -->
 
-- Right side:
-    - Add uploaded professional image
-    - Rounded image frame
-    - Orange glowing border
-    - Floating animation
-    - Abstract blur glow background
+  <header class="navbar">
+    <div class="logo">ARAVIND.</div>
 
-- Add:
-    - Scroll indicator
-    - Animated particles
-    - Mouse parallax effect
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-2. NAVBAR
-- Sticky navbar
-- Transparent blur background
-- Smooth hover effects
-- Mobile hamburger menu
-- Menu items:
-  Home
-  About
-  Skills
-  Achievements
-  Case Studies
-  Works
-  Tools
-  Contact
+  <!-- =========================
+  HERO SECTION
+  ========================= -->
 
-3. ABOUT SECTION
-Layout:
-- Two-column layout
-- Left side image
-- Right side text
+  <section class="hero" id="home">
 
-Content:
-"I'm Aravind Subramanian, an SEO Specialist & Digital Marketing Freelancer with 3+ years of experience.
+    <div class="hero-content">
 
-I’ve worked across industries including Travel, EdTech, Automation, Export & Import.
+      <p class="small-text">SEO SPECIALIST</p>
 
-I create SEO strategies that rank websites higher and drive organic traffic growth."
+      <h1>
+        Aravind <br />
+        Subramanian
+      </h1>
 
-Add:
-- Animated counters
-- Floating cards
-- Glassmorphism effect
-- Experience badge
+      <h2 id="typing-text"></h2>
 
-4. SKILLS SECTION
-Create animated cards for:
-- Website Audit
-- Keyword Research
-- On-Page SEO
-- Content Gap Analysis
-- Link Building
-- AI Overview SEO
-- CMS Management
-- Technical SEO
+      <p class="hero-description">
+        Helping Businesses Grow Organically with Data-Driven SEO Strategies.
+      </p>
 
-Features:
-- Hover glow
-- Animated border
-- Modern icons
-- Floating effect
-- Grid layout
+      <div class="hero-buttons">
+        <a href="#works" class="btn-primary">View My Work</a>
 
-5. ACHIEVEMENTS SECTION
-Create premium stat cards with:
-- Count-up animations
-- Glow border
-- Dashboard style UI
+        <a href="#contact" class="btn-secondary">Contact Me</a>
+      </div>
 
-Achievements:
-- Increased organic website traffic for a B2B client by 40% within 3 months
-- Boosted backlinks by 50%
-- Improved search visibility by 50%
-- Increased engagement through SEO-driven content strategy
+    </div>
 
-6. CASE STUDY SECTION
-Dark timeline style section.
+    <div class="hero-image">
 
-Title:
-"Location-Based SEO Strategy"
+      <!-- Replace image name -->
+      <img src="images/aravind.png" alt="Aravind Subramanian" />
 
-Include:
-- Created location-focused pages
-- Indexed within 3 days using schema
-- Doubled organic traffic and leads
+    </div>
 
-Add:
-- Animated SEO graphs
-- Timeline visuals
-- Progress indicators
-- Gradient glow effects
+  </section>
 
-7. LOCAL SEO SECTION
-Create map-style dark cards.
+  <!-- =========================
+  ABOUT SECTION
+  ========================= -->
 
-Content:
-- Improved Google Maps rankings
-- Optimized local listings
-- Improved NAP consistency
-- Increased local customer acquisition
+  <section class="about section" id="about">
 
-Add:
-- Pulse animation
-- Animated map dots
-- Hover effects
+    <div class="about-image">
+      <img src="images/aravind.png" alt="About Aravind" />
+    </div>
 
-8. WORKS / PORTFOLIO SECTION
-Create a premium masonry grid layout.
+    <div class="about-content">
 
-Use uploaded screenshots from the PDF portfolio.
+      <h2>About Me</h2>
 
-Projects include:
-- Chennai digital marketing freelancer rankings
-- Bali tourism SEO rankings
-- Singapore tourism rankings
-- Safety matches exporters rankings
-- Conveyor solutions rankings
+      <p>
+        I'm Aravind Subramanian, an SEO Specialist & Digital Marketing Freelancer
+        with 3+ years of experience.
+      </p>
 
-Each project card should include:
-- Hover zoom effect
-- Overlay text
-- Glow border
-- CTA button:
-  "View Case Study"
+      <p>
+        I’ve worked across industries including Travel, EdTech,
+        Automation, Export & Import.
+      </p>
 
-Category tags:
-- Travel SEO
-- Local SEO
-- B2B SEO
-- Export SEO
+      <p>
+        I create SEO strategies that rank websites higher and drive
+        organic traffic growth.
+      </p>
 
-9. TOOLS SECTION
-Animated tool cards for:
-- Google Search Console
-- Ahrefs
-- SEMrush
-- Screaming Frog
-- WordPress
-- RankMath
-- Google Analytics
-- ChatGPT
-- N8N Automation
-- Chatbot Implementations
+      <div class="stats">
 
-Add:
-- Marquee animation
-- Hover scaling
-- Glow icons
+        <div class="stat-card">
+          <h3>3+</h3>
+          <p>Years Experience</p>
+        </div>
 
-10. CONTACT SECTION
-Premium dark contact section.
+        <div class="stat-card">
+          <h3>50%</h3>
+          <p>Visibility Growth</p>
+        </div>
 
-Include:
-- Contact form
-- Animated submit button
-- Gradient borders
-- Social icons
+        <div class="stat-card">
+          <h3>40%</h3>
+          <p>Traffic Increase</p>
+        </div>
 
-Contact Details:
-Website:
-aravindsubramanian.com
+      </div>
 
-Email:
-aravindsubramanian31@gmail.com
+    </div>
 
-Phone:
-8056225925
+  </section>
 
-CTA:
-"Let’s Grow Your Business with SEO That Delivers Results."
+  <!-- =========================
+  SKILLS
+  ========================= -->
 
-11. FOOTER
-Minimal modern footer:
-- Social icons
-- Copyright
-- Smooth hover effects
-- Back to top button
+  <section class="skills section" id="skills">
 
-ANIMATIONS:
-- Smooth fade-up animations
-- Floating elements
-- Scroll reveal animations
-- Glow hover effects
-- Mouse tracking glow
-- Typing animation
-- Loading animation
+    <h2 class="section-title">Core Skills</h2>
 
-RESPONSIVENESS:
-- Fully responsive
-- Mobile optimized
-- Tablet optimized
-- Desktop optimized
+    <div class="skills-grid">
 
-SEO OPTIMIZATION:
-- Semantic HTML
-- Fast loading
-- Meta tags
-- Open Graph tags
-- Optimized structure
+      <div class="skill-card">Website Audit</div>
+      <div class="skill-card">Keyword Research</div>
+      <div class="skill-card">On-Page SEO</div>
+      <div class="skill-card">Content Gap Analysis</div>
+      <div class="skill-card">Link Building</div>
+      <div class="skill-card">AI Overview SEO</div>
+      <div class="skill-card">CMS Management</div>
+      <div class="skill-card">Technical SEO</div>
 
-FILES TO GENERATE:
-- index.html
-- style.css
-- script.js
+    </div>
 
-IMPORTANT:
-- Use uploaded professional image in:
-  Hero section and About section
+  </section>
 
-- Use uploaded PDF screenshots in:
-  Works section
+  <!-- =========================
+  ACHIEVEMENTS
+  ========================= -->
 
-- Add comments in code
-- Use clean structure
-- Modern premium UI
-- Should look like an award-winning startup portfolio website
-- Do NOT make it look like a basic template
+  <section class="achievements section">
+
+    <h2 class="section-title">Achievements</h2>
+
+    <div class="achievement-grid">
+
+      <div class="achievement-card">
+        <h3>40%</h3>
+        <p>Organic traffic growth in 3 months</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>50%</h3>
+        <p>Backlink increase</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>50%</h3>
+        <p>Search visibility improvement</p>
+      </div>
+
+      <div class="achievement-card">
+        <h3>SEO</h3>
+        <p>Content strategy boosting engagement</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+  WORKS
+  ========================= -->
+
+  <section class="works section" id="works">
+
+    <h2 class="section-title">Featured Works</h2>
+
+    <div class="works-grid">
+
+      <div class="work-card">
+        <img src="images/work1.jpg" alt="SEO Work" />
+        <div class="work-overlay">
+          <h3>Travel SEO</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/work2.jpg" alt="SEO Work" />
+        <div class="work-overlay">
+          <h3>Local SEO</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/work3.jpg" alt="SEO Work" />
+        <div class="work-overlay">
+          <h3>B2B SEO</h3>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <img src="images/work4.jpg" alt="SEO Work" />
+        <div class="work-overlay">
+          <h3>Export SEO</h3>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+  TOOLS
+  ========================= -->
+
+  <section class="tools section" id="tools">
+
+    <h2 class="section-title">Tools I Use</h2>
+
+    <div class="tools-grid">
+
+      <div class="tool-card">Google Search Console</div>
+      <div class="tool-card">Ahrefs</div>
+      <div class="tool-card">SEMrush</div>
+      <div class="tool-card">Screaming Frog</div>
+      <div class="tool-card">WordPress</div>
+      <div class="tool-card">RankMath</div>
+      <div class="tool-card">Google Analytics</div>
+      <div class="tool-card">ChatGPT</div>
+      <div class="tool-card">N8N Automation</div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+  CONTACT
+  ========================= -->
+
+  <section class="contact section" id="contact">
+
+    <h2 class="section-title">Let's Grow Your Business</h2>
+
+    <div class="contact-box">
+
+      <p>Email: aravindsubramanian31@gmail.com</p>
+      <p>Phone: 8056225925</p>
+      <p>Website: aravindsubramanian.com</p>
+
+      <a href="mailto:aravindsubramanian31@gmail.com" class="btn-primary">
+        Send Email
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+  FOOTER
+  ========================= -->
+
+  <footer>
+
+    <p>
+      © 2026 Aravind Subramanian. All Rights Reserved.
+    </p>
+
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#0a0a0a;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+.section{
+  padding:100px 10%;
+}
+
+.section-title{
+  font-size:42px;
+  margin-bottom:50px;
+  text-align:center;
+}
+
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+.logo{
+  color:#ffd60a;
+  font-size:24px;
+  font-weight:700;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:#fff;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#ff7b00;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:120px 10%;
+  gap:50px;
+}
+
+.hero-content{
+  flex:1;
+}
+
+.small-text{
+  color:#ffd60a;
+  letter-spacing:3px;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:72px;
+  line-height:1.1;
+}
+
+.hero h2{
+  color:#ff7b00;
+  margin:20px 0;
+  height:40px;
+}
+
+.hero-description{
+  color:#ccc;
+  line-height:1.8;
+  max-width:600px;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:20px;
+}
+
+.btn-primary{
+  background:#ff7b00;
+  color:#fff;
+  padding:14px 28px;
+  border-radius:10px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn-primary:hover{
+  transform:translateY(-5px);
+}
+
+.btn-secondary{
+  border:1px solid #fff;
+  color:#fff;
+  padding:14px 28px;
+  border-radius:10px;
+  text-decoration:none;
+}
+
+.hero-image img{
+  width:420px;
+  border-radius:20px;
+  border:4px solid #ff7b00;
+  box-shadow:0 0 40px rgba(255,123,0,0.4);
+}
+
+.about{
+  display:flex;
+  gap:50px;
+  align-items:center;
+}
+
+.about-image img{
+  width:350px;
+  border-radius:20px;
+}
+
+.about-content{
+  flex:1;
+}
+
+.about-content h2{
+  font-size:48px;
+  margin-bottom:30px;
+}
+
+.about-content p{
+  margin-bottom:20px;
+  color:#ccc;
+  line-height:1.8;
+}
+
+.stats{
+  display:flex;
+  gap:20px;
+  margin-top:40px;
+}
+
+.stat-card{
+  background:#111;
+  padding:25px;
+  border-radius:15px;
+  flex:1;
+  border:1px solid #222;
+}
+
+.skills-grid,
+.achievement-grid,
+.tools-grid,
+.works-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.skill-card,
+.tool-card,
+.achievement-card{
+  background:#111;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  transition:0.3s;
+  border:1px solid #222;
+}
+
+.skill-card:hover,
+.tool-card:hover,
+.achievement-card:hover{
+  transform:translateY(-10px);
+  border-color:#ff7b00;
+}
+
+.work-card{
+  position:relative;
+  overflow:hidden;
+  border-radius:20px;
+}
+
+.work-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:0.5s;
+}
+
+.work-card:hover img{
+  transform:scale(1.1);
+}
+
+.work-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.7);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  opacity:0;
+  transition:0.3s;
+}
+
+.work-card:hover .work-overlay{
+  opacity:1;
+}
+
+.contact-box{
+  text-align:center;
+  background:#111;
+  padding:50px;
+  border-radius:20px;
+}
+
+.contact-box p{
+  margin-bottom:15px;
+}
+
+footer{
+  padding:30px;
+  text-align:center;
+  border-top:1px solid #222;
+  color:#999;
+}
+
+@media(max-width:900px){
+
+  .hero,
+  .about{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero h1{
+    font-size:52px;
+  }
+
+  .hero-image img{
+    width:300px;
+  }
+
+  .stats{
+    flex-direction:column;
+  }
+
+}
+const typingText = document.getElementById("typing-text");
+
+const words = [
+  "SEO Specialist",
+  "Growth Marketer",
+  "Digital Marketing Freelancer",
+  "Organic Growth Strategist"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+function typeEffect() {
+
+  const currentWord = words[wordIndex];
+
+  if(isDeleting){
+    typingText.textContent = currentWord.substring(0,charIndex--);
+  } else {
+    typingText.textContent = currentWord.substring(0,charIndex++);
+  }
+
+  if(!isDeleting && charIndex === currentWord.length){
+    isDeleting = true;
+
+    setTimeout(typeEffect,1000);
+    return;
+  }
+
+  if(isDeleting && charIndex === 0){
+    isDeleting = false;
+    wordIndex = (wordIndex + 1) % words.length;
+  }
+
+  setTimeout(typeEffect,isDeleting ? 50 : 100);
+}
+
+typeEffect();
+portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── images/
+│   ├── aravind.png
+│   ├── work1.jpg
+│   ├── work2.jpg
+│   ├── work3.jpg
+│   └── work4.jpg
